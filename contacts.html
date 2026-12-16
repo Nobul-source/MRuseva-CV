@@ -29,7 +29,7 @@
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
   {
-    "@context": "http://schema.org",
+    "@context": "https://schema.org",
     "@type": "ContactPage",
     "name": "Контакти - Марчела Русева",
     "url": "https://mruseva-portfolio.vercel.app/contacts.html",
@@ -52,7 +52,6 @@
   }
   </script>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="logo-style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,23 +129,7 @@
         </div>
     </footer>
 
-    <script>
 
-        var tablinks = document.getElementsByClassName('tab-links');
-        var tabcontents = document.getElementsByClassName('tab-contents');
-
-        function opentab(tabname) {
-            for (tablink of tablinks) {
-                tablink.classList.remove("active-link");
-            }
-            for (tabcontent of tabcontents) {
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-
-        }
-    </script>
 
     <script>
         var sidemenu = document.getElementById("sidemenu");

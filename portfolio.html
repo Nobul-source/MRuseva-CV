@@ -10,7 +10,7 @@
     <meta property="og:title" content="Портфолио | Марчела Русева - Уеб дизайн и SEO проекти">
     <meta property="og:description"
         content="Разгледайте портфолиото на Марчела Русева – уеб дизайн, SEO и дигитални проекти, които съчетават креативност, стратегия и реални резултати.">
-    <meta property="og:url" content="https://mruseva-portfolio.vercel.app/portfolio">
+    <meta property="og:url" content="https://mruseva-portfolio.vercel.app/portfolio.html">
     <meta property="og:site_name" content="Марчела Русева">
     <meta property="og:image" content="https://mruseva-portfolio.vercel.app/images/og/og.jpg">
     <meta property="og:image:width" content="1200">
@@ -28,10 +28,10 @@
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
   {
-    "@context": "http://schema.org",
+    "@context": "https://schema.org",
     "@type": "CreativeWork",
     "name": "Портфолио на Марчела Русева",
-    "url": "https://mruseva-portfolio.vercel.app/portfolio",
+    "url": "https://mruseva-portfolio.vercel.app/portfolio.html",
     "image": "https://mruseva-portfolio.vercel.app/images/og/portfolio-og.jpg",
     "description": "Уеб дизайн, SEO и дигитални проекти, създадени от Марчела Русева.",
     "creator": {
@@ -188,23 +188,6 @@
         </div>
     </footer>
 
-    <script>
-
-        var tablinks = document.getElementsByClassName('tab-links');
-        var tabcontents = document.getElementsByClassName('tab-contents');
-
-        function opentab(tabname) {
-            for (tablink of tablinks) {
-                tablink.classList.remove("active-link");
-            }
-            for (tabcontent of tabcontents) {
-                tabcontent.classList.remove("active-tab");
-            }
-            event.currentTarget.classList.add("active-link");
-            document.getElementById(tabname).classList.add("active-tab");
-
-        }
-    </script>
 
     <script>
         var sidemenu = document.getElementById("sidemenu");
